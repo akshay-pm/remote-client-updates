@@ -1,24 +1,28 @@
 {
-  "version": "0.10.1",
-  "notes": "- Fixed an issue where manually entered credentials didn’t work.\n- Added optional clipboard history that clears when the app locks or closes.\n- Added reusable command snippets for connected sessions.\n- Renamed Environments to Groups to better reflect the different ways users can organize machines.",
-  "pub_date": "2026-10-19T13:38:56Z",
+  "version": "0.11.7",
+  "notes": "- Fixed blurry host rendering when grouping machines by VPC.",
+  "pub_date": "2026-12-18T15:59:41Z",
   "platforms": {
+    "windows-x86_64-nsis": {
+      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.11.7/Remote.Client_0.11.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjMxK08vTmlaTTdTY3hTWXlGTE1mcEIvdy9RY3lnYU8xTE5kZWQ4bzJLTzRIVmNwb3daY29FQk00V0JGWDBqK2JYS1Q0WXR3MW10VkpMdElsaDY4T0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA5MzU1CWZpbGU6UmVtb3RlIENsaWVudF8wLjExLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuNwpjNlVFTzVZa3BHZ0paVFFlWkZXckZoK2RmeHJhZ2w1bUlxTFEwMFdSbFBJNHJUb1dqWVl2dnRBaXQ0dTRhU2NLbkp1VjRHcUNJOFhNRk5aTVdQRTRDUT09Cg=="
+    },
     "windows-x86_64-msi": {
-      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.10.1/Remote.Client_0.10.1_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjB2aElZTEltMlVJdWdBSTBDV0Ivdk1qSEY5OXFFQmhWUzN1OWNXTjZZL3BPZlhxayttRVQ2SmlkZENUTFlHU0VCMSt1aFVMSDBFZDJlUXpzSVJsNkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjIxNTY3CWZpbGU6UmVtb3RlIENsaWVudF8wLjEwLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMTAuMQppaWw4M1FIUjNIZGxFNEhhcytuQUgySFF6dVp5RTYrRkJlRGMxa1NIenEyQWhiUVVINTNlckk1cTRyc0V2UTBaMnMrcVgxdndPMFRvSlpPTjQybk1Edz09Cg=="
+      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.11.7/Remote.Client_0.11.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjMxK08vTmlaTTdTY3hTWXlGTE1mcEIvdy9RY3lnYU8xTE5kZWQ4bzJLTzRIVmNwb3daY29FQk00V0JGWDBqK2JYS1Q0WXR3MW10VkpMdElsaDY4T0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA5MzU1CWZpbGU6UmVtb3RlIENsaWVudF8wLjExLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuNwpjNlVFTzVZa3BHZ0paVFFlWkZXckZoK2RmeHJhZ2w1bUlxTFEwMFdSbFBJNHJUb1dqWVl2dnRBaXQ0dTRhU2NLbkp1VjRHcUNJOFhNRk5aTVdQRTRDUT09Cg=="
     },
     "windows-x86_64": {
-      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.10.1/Remote.Client_0.10.1_x64_en-US.msi",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjB2aElZTEltMlVJdWdBSTBDV0Ivdk1qSEY5OXFFQmhWUzN1OWNXTjZZL3BPZlhxayttRVQ2SmlkZENUTFlHU0VCMSt1aFVMSDBFZDJlUXpzSVJsNkFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjIxNTY3CWZpbGU6UmVtb3RlIENsaWVudF8wLjEwLjFfeDY0X2VuLVVTLm1zaQl2ZXJzaW9uOjAuMTAuMQppaWw4M1FIUjNIZGxFNEhhcytuQUgySFF6dVp5RTYrRkJlRGMxa1NIenEyQWhiUVVINTNlckk1cTRyc0V2UTBaMnMrcVgxdndPMFRvSlpPTjQybk1Edz09Cg=="
+      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.11.7/Remote.Client_0.11.7_x64-setup.exe",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjMxK08vTmlaTTdTY3hTWXlGTE1mcEIvdy9RY3lnYU8xTE5kZWQ4bzJLTzRIVmNwb3daY29FQk00V0JGWDBqK2JYS1Q0WXR3MW10VkpMdElsaDY4T0E0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA5MzU1CWZpbGU6UmVtb3RlIENsaWVudF8wLjExLjdfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMTEuNwpjNlVFTzVZa3BHZ0paVFFlWkZXckZoK2RmeHJhZ2w1bUlxTFEwMFdSbFBJNHJUb1dqWVl2dnRBaXQ0dTRhU2NLbkp1VjRHcUNJOFhNRk5aTVdQRTRDUT09Cg=="
     },
     "darwin-aarch64": {
-      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.10.1/Remote.Client.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1Ujc2c3RUTDlsdXZWWEJ4TXhxVlF6anM5UVkyWVVzNURFR2hrT1ZwMldNaURodE1PdGpZV0w1OUlzeUtHcStaaVFzWVJRZ09RL0htUUIzcE4xUk1zbmdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkzNjIyNzY4CWZpbGU6UmVtb3RlIENsaWVudC5hcHAudGFyLmd6CXZlcnNpb246MC4xMC4xClBad3UyVU1tK28yTjlSVTIrSFlnMGl4UE1tLzdXT3d4djJDa2hvVlJDUEYxVTc5RDdsdlhUaDV2WUVkMzJ3cnFFNWNuQzhPRXVoVU5nYmc3UWMzK0JRPT0K"
+      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.11.7/Remote.Client.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUU2dCd1B4dFF1UjU3VG1uR2Y0MHRCMk93dGZkMVZhR2gvTDZsVzBUZ0RzYXkyVWdvdVkzeFBsQitnNTcxZFVHSEdqendkZWtRa3JOZVVxOUt3ajJpVHZzYTErMTZOeFFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjA4MTEwCWZpbGU6UmVtb3RlIENsaWVudC5hcHAudGFyLmd6CXZlcnNpb246MC4xMS43CjF3NC9JZ1pyUjl4NVZqdHdsTzhCUDJJTGlyU2hUVFBMbUtWb1ZqeTNhYng2V0NZK201ODhoQi81blhqK0g4aEk2VjZEY1MzTE5YcE81NDBKOFVOdUF3PT0K"
     }
   },
   "downloads": {
     "darwin-aarch64": {
-      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.10.1/Remote.Client_0.10.1_aarch64.dmg"
+      "url": "https://github.com/akshay-pm/remote-client-updates/releases/download/v0.11.7/Remote.Client_0.11.7_aarch64.dmg"
     }
   }
 }
